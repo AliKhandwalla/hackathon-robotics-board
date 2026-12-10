@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Card</title>
+</head>
+
+<body>
+    <h1>
+        Create Card
+    </h1>
+    <nav>
+        <ul>
+            <li><a href="#">View Cards</a></li>
+            <li><a href="#">Create Card</a></li>
+        </ul>
+    </nav>
+
+    <h2>Name your card:</h2>
+    <textarea name="cardName" placeholder="Card Name" required></textarea>
+    <h2>Write your card description: </h2>
+    <textarea name="cardDescription" placeholder="Card Description" required></textarea>
+    <h2>Is it a part of To-Do, In-Progress, or Completed?</h2>
+    <select name="cardStatus" required>
+        <option value="to-do">To-Do</option>
+        <option value="in-progress">In-Progress</option>
+        <option value="completed">Completed</option>
+    </select>
+    <hr>
+    <button type="submit">Create Card</button>
+</body>
+
+</html>
